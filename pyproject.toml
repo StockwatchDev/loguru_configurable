@@ -23,7 +23,7 @@ classifiers = [
 ]
 dependencies = [
   "application_settings (>=0.5.0)",
-  "loguru (>=0.7)",
+  "loguru (>=0.8.0)",
   "loguru-config (>=0.1)",
   "loguru-logging-intercept (>=0.1)",
 ]
